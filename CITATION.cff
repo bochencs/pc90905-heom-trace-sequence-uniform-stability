@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this manuscript or verification code, please cite it as below."
+title: "Uniform Stability of the Full Bosonic Hierarchy in Trace-Sequence Norm (PC-90905)"
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: University of Hong Kong
+date-released: 2026-12-26
+repository-code: "https://github.com/bochencs/pc90905-heom-trace-sequence-uniform-stability"
+license: CC-BY-4.0

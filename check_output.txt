@@ -1,0 +1,2 @@
+$ python3 paths.py
+196605 two-mode initial data and jump words passed
